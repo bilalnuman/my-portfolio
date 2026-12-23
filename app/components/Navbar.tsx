@@ -31,7 +31,7 @@ export default function Navbar() {
         }`}
       >
         <a href="#" className="font-display text-lg font-bold tracking-tight">
-          MB.Dev
+          MB. Dev
         </a>
 
         <nav className="hidden items-center gap-7 text-sm md:flex">
