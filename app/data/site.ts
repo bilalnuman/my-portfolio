@@ -113,7 +113,7 @@ export const EXPERIENCE = [
     company: "Digimark",
     role: "Senior Full-Stack",
     period: "2025 — Present",
-    desc: "Lead frontend development of production SaaS platforms with Next.js, React, and TypeScript — including an AI voice-agent product and an enterprise operations suite for international clients. Build AI-integrated, multi-panel interfaces with role-based access, analytics, and reusable component systems.",
+    desc: "Architect and ship end-to-end SaaS platforms for international clients across Next.js, React, TypeScript, and Node.js, spanning an AI voice-agent product and an enterprise operations suite with RBAC, analytics pipelines, API integrations, and scalable UI systems.",
   },
   {
     company: "Zweidevs",
