@@ -86,9 +86,9 @@ Screenshots will be added here to demonstrate the actual user interface and resp
 ## Author
 
 **Muhammad Bilal**  
-Senior Full Stack Software Engineer
+Senior Full-Stack JavaScript Engineer | React, Next.js, Node.js & TypeScript | SaaS and AI Integrations
 
-- LinkedIn: [Muhammad Bilal](https://www.linkedin.com/in/muhammad-bilal-eng/)
+- LinkedIn: [Muhammad Bilal](https://www.linkedin.com/in/muhammad-bilal-mern/)
 - GitHub: [bilalhuman](https://github.com/bilalhuman)
 
 ---
