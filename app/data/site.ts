@@ -111,7 +111,7 @@ export const PROJECTS: Project[] = [
 export const EXPERIENCE = [
   {
     company: "Digimark",
-    role: "Senior Frontend Engineer",
+    role: "Senior Full-Stack",
     period: "2025 — Present",
     desc: "Lead frontend development of production SaaS platforms with Next.js, React, and TypeScript — including an AI voice-agent product and an enterprise operations suite for international clients. Build AI-integrated, multi-panel interfaces with role-based access, analytics, and reusable component systems.",
   },
@@ -136,7 +136,7 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS = [
-  { group: "Core", items: ["React.js", "Next.js", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3/SCSS"] },
+  { group: "Core", items: ["Node Js","React.js", "Next.js", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3/SCSS"] },
   { group: "State & Data", items: ["Redux Toolkit", "RTK Query", "TanStack Query", "Zustand", "React Hook Form", "Zod"] },
   { group: "UI & Styling", items: ["Tailwind CSS", "Material UI", "Radix UI", "shadcn/ui", "HeroUI", "Framer Motion"] },
   { group: "Integrations", items: ["REST APIs", "AI / LLM APIs", "Stripe", "Firebase", "Recharts", "Axios"] },
