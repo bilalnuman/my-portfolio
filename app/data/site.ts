@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Muhammad Bilal",
   role: "Senior Full-Stack",
-  tagline: "React · Next.js · TypeScript · AI-Integrated UIs",
+  tagline: "Node Js,React · Next.js · TypeScript · AI-Integrated UIs",
   email: "bilal.kalri@gmail.com",
   phone: "+92 314 1401358",
   location: "Lahore, Pakistan · Remote",
