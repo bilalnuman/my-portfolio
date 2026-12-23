@@ -57,7 +57,7 @@ export default function Hero() {
               View my work
               <svg className="h-4 w-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
-            <a href="#contact" download className="inline-flex items-center gap-2 rounded-xl border border-ink-900/15 bg-white/60 px-5 py-3 text-sm font-semibold backdrop-blur transition-colors hover:bg-white dark:border-white/15 dark:bg-white/5 dark:hover:bg-white/10">
+            <a href="#contact" className="inline-flex items-center gap-2 rounded-xl border border-ink-900/15 bg-white/60 px-5 py-3 text-sm font-semibold backdrop-blur transition-colors hover:bg-white dark:border-white/15 dark:bg-white/5 dark:hover:bg-white/10">
               Get In touch
             </a>
             <div className="flex items-center gap-3 pl-1 text-ink-600 dark:text-paper-200/70">
