@@ -144,7 +144,7 @@ export const SKILLS = [
 ];
 
 export const SERVICES = [
-  { title: "Frontend Engineering", desc: "Design systems, reusable component libraries, pixel-accurate Figma-to-code, and delightful micro-interactions." },
+  { title: "Full Stack Engineering", desc: "I build end-to-end products from accessible, high-craft interfaces down to resilient backends — covering auth, relational data modeling, async workers, and cloud deployment, with a focus on voice agents, LLM tools, and document-AI systems." },
   { title: "AI-Integrated UIs", desc: "Interfaces built around LLM, voice-agent, and document-AI APIs — the frontend layer that makes AI usable." },
   { title: "Performance & Accessibility", desc: "Fast, WCAG-aligned, cross-browser apps: code splitting, lazy loading, SSR/SSG, and Core Web Vitals." },
 ];
