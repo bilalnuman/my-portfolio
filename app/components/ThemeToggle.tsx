@@ -5,6 +5,7 @@ export default function ThemeToggle() {
   const [dark, setDark] = useState(true);
   useEffect(() => setDark(document.documentElement.classList.contains("dark")), []);
   useEffect(() => {
+    console.log(dark)
     const root = document.documentElement;
     if (dark) { root.classList.add("dark"); localStorage.setItem("theme", "dark"); }
     else { root.classList.remove("dark"); localStorage.setItem("theme", "light"); }
