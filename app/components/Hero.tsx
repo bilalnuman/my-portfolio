@@ -46,6 +46,7 @@ export default function Hero() {
 
           <p className={`mt-5 max-w-xl text-base text-ink-700/80 dark:text-paper-200/70 md:text-lg ${stagger(2)}`} style={{ transitionDelay: "0.23s" }}>
             {SITE.role} with 5+ years crafting scalable, accessible, high-performance interfaces in{" "}
+             <strong className="font-semibold text-ink-900 dark:text-white">Node Js</strong>,{" "}
             <strong className="font-semibold text-ink-900 dark:text-white">React</strong>,{" "}
             <strong className="font-semibold text-ink-900 dark:text-white">Next.js</strong> &{" "}
             <strong className="font-semibold text-ink-900 dark:text-white">TypeScript</strong> — including AI-integrated product UIs.
