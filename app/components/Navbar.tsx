@@ -30,10 +30,7 @@ export default function Navbar() {
             : "border-b border-transparent"
         }`}
       >
-        <img src="/logo.png" alt="logo"/>
-        {/* <a href="#" className="font-display text-lg font-bold tracking-tight">
-          MB. Dev
-        </a> */}
+        <img src="/logo.png" alt="logo" className="w-[140px]"/>
 
         <nav className="hidden items-center gap-7 text-sm md:flex">
           {links.map((l) => (
