@@ -13,9 +13,7 @@ export default function About() {
               Senior Full-Stack  who ships
             </h2>
             <p className="mt-4 text-ink-700/80 dark:text-paper-200/70">
-              I turn complex product requirements into fast, accessible, maintainable interfaces —
-              with a growing specialty in the UI layer around AI: voice agents, LLM tools, and
-              document-AI products.
+              I build end-to-end products from accessible, high-craft interfaces down to resilient backends — covering auth, relational data modeling, async workers, and cloud deployment, with a focus on voice agents, LLM tools, and document-AI systems.
             </p>
             <div className="mt-5 flex flex-wrap gap-2 text-xs">
               {["Remote-first", "Component systems", "Performance", "Accessibility"].map((t) => (
