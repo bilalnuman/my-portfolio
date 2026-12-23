@@ -10,7 +10,7 @@ export default function About() {
           <Reveal>
             <SectionEyebrow>About</SectionEyebrow>
             <h2 className="mt-4 font-display text-3xl font-bold tracking-tight md:text-4xl">
-              Frontend engineer who ships
+              Senior Full-Stack  who ships
             </h2>
             <p className="mt-4 text-ink-700/80 dark:text-paper-200/70">
               I turn complex product requirements into fast, accessible, maintainable interfaces —
