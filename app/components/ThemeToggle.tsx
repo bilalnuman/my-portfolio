@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 export default function ThemeToggle() {
   const [dark, setDark] = useState(true);
-  useEffect(() => setDark(document.documentElement.classList.contains("dark")), []);
+  // useEffect(() => setDark(document.documentElement.classList.contains("dark")), []);
   useEffect(() => {
     console.log(dark)
     const root = document.documentElement;
