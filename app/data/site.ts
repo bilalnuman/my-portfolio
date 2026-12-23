@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Muhammad Bilal",
-  role: "Senior Frontend Engineer",
+  role: "Senior Full-Stack",
   tagline: "React · Next.js · TypeScript · AI-Integrated UIs",
   email: "bilal.kalri@gmail.com",
   phone: "+92 314 1401358",
@@ -8,7 +8,7 @@ export const SITE = {
   cv: "/muhammad-bilal.pdf",
   socials: {
     github: "https://github.com/bilalnuman",
-    linkedin: "https://www.linkedin.com/in/muhammad-bilal-eng/",
+    linkedin: "https://www.linkedin.com/in/muhammad-bilal-mern/",
   },
   // rotating words in the hero
   rotating: ["production SaaS", "AI-powered interfaces", "design systems", "real-time dashboards"],
